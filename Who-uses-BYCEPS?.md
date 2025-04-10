@@ -1,7 +1,7 @@
 Here is a list of LAN party events that have been, or are, using BYCEPS:
 
 | Event Name | Date | Place | Seats | Website | Notes |
-| - | - | - | - | - |
+| - | - | - | - | - | - |
 | LANresort 2014 | 2014-12-05 to 2025-12-08 | Bispingen, Germany | 200 | https://www.lanresort.de/ | - |
 | LANresort 2015 | 2015-04-24 to 2015-04-27 | Bispingen, Germany | 58 | https://www.lanresort.de/ | - |
 | LANresort 2016 | 2016-04-15 to 2016-04-18 | Bispingen, Germany | 242 | https://www.lanresort.de/ | - |
