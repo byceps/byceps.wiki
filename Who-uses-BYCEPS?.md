@@ -23,6 +23,7 @@ Here is a list of LAN party events that have been, or are, using BYCEPS:
 | Ro.Fl.-LAN 8 | 2024-11-15 to 2024-11-17 | Cuxhaven, Germany | 44 | https://www.rofl-lan.de/ |
 | Green LAN-Party 8 | 2025-11-06 to 2025-11-09 | Bremen, Germany | 54 | https://green-lan.party/ |
 | LANresort 2025 | 2025-05-02 to 2025-05-05 | Bispingen, Germany | 354 | https://www.lanresort.de/ |
+| Oldenbyte LAN 2025 | 2025-09-12 to 2025-09-14 | Oldenburg, Germany | 168 | https://oldenbyte.de/ |
 | NorthCon 2025 | 2025-10-16 to 2025-10-19 | Neumünster, Germany | 1228 | https://www.northcon.de/ |
 | Ro.Fl.-LAN 9 | 2025-11-07 to 2025-11-09 | Cuxhaven, Germany | 57 | https://www.rofl-lan.de/ |
 
