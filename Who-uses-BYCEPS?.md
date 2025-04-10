@@ -17,7 +17,7 @@ Here is a list of LAN party events that have been, or are, using BYCEPS:
 | LANresort 2023 | 05–08 May 2023 | Bispingen, Germany | 350 | https://www.lanresort.de/ |
 | Green LAN-Party 7 | 12–15 October 2023 | Bremen, Germany | 54 | https://glp.deaf-clan.de/ |
 | NorthCon 2023 | 12–15 October 2023 | Neumünster, Germany | 1348 | https://www.northcon.de/ |
-| Ro.Fl.-LAN 7: Es war einmal … | 10–12 November 2023 | Cuxhaven, Germany | 70 | https://www.rofl-lan.de/ |
+| Ro.Fl.-LAN 7 | 10–12 November 2023 | Cuxhaven, Germany | 70 | https://www.rofl-lan.de/ |
 | LANresort 2024 | 03–06 May 2024 | Bispingen, Germany | 354 | https://www.lanresort.de/ |
 | NorthCon 2024 | 03–06 October 2024 | Neumünster, Germany | 1228 | https://www.northcon.de/ |
 | Ro.Fl.-LAN 8 | 15–17 November 2024 | Cuxhaven, Germany | 44 | https://www.rofl-lan.de/ |
