@@ -1,3 +1,5 @@
+## LAN Parties
+
 Here is a list of LAN party events that have been, or are, using BYCEPS:
 
 | Event Name | Date | Place | Seats |
@@ -33,3 +35,16 @@ Here is a list of LAN party events that have been, or are, using BYCEPS:
 **Notes**
 
 <sup>†</sup> Almost sold out, but then canceled due to COVID-19.
+
+
+## Organizations
+
+For a slightly different perspective, here is a list of organizations/organizer teams/event series/projects that use BYCEPS:
+
+* [NorthCon e.V.](https://verein.northcon.de/) (NorthCon, LANresort)
+* [OrgaTalk](https://www.orgatalk.de/)
+* [Green LAN-Party](https://green-lan.party/)
+* [Ro.Fl. e.V.](https://www.rofl-lan.de/)
+* [Osnabrück Gaming e.V.](https://os-gg.de/) (W-LAN)
+* [Oldenbyte e.V.](https://oldenbyte.de/)
+* [GybraLAN:RE](https://gybralanre.de/)
