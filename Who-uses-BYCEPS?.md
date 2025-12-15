@@ -26,9 +26,11 @@ Here is a list of LAN party events that have been, or are, using BYCEPS:
 | [W-LAN 2024](https://wlan.os-gg.de/) | 21–22 December 2024 | Osnabrück, Germany | 70 |
 | [LANresort 2025](https://www.lanresort.de/) | 02–05 May 2025 | Bispingen, Germany | 354 |
 | [Oldenbyte LAN 2025](https://oldenbyte.de/) | 12–14 September 2025 | Oldenburg, Germany | 168 |
+| [Strafbier-Lan 13](https://strafbier-lan.de/) | 02–05 October 2025 | Germany | 14 |
 | [NorthCon 2025](https://www.northcon.de/) | 16–19 October 2025 | Neumünster, Germany | 1248 |
 | [Green LAN-Party 8](https://green-lan.party/) | 06–09 November 2025 | Bremen, Germany | 54 |
 | [Ro.Fl.-LAN 9](https://www.rofl-lan.de/) | 07–09 November 2025 | Cuxhaven, Germany | 57 |
+| [Strafbier-Lan 14](https://strafbier-lan.de/) | 12–14 December 2025 | Germany | 14 |
 | [W-LAN 2025](https://wlan.os-gg.de/) | 20–21 December 2025 | Osnabrück, Germany | 70 |
 | [LANresort 2026](https://www.lanresort.de/) | 30 April–04 May 2026 | Bispingen, Germany | 354 |
 | [NorthCon 2026](https://www.northcon.de/) | 01–04 October 2026 | Neumünster, Germany | 1248 |
@@ -48,4 +50,5 @@ For a slightly different perspective, here is a list of organizations/organizer 
 * [Ro.Fl. e.V.](https://www.rofl-lan.de/)
 * [Osnabrück Gaming e.V.](https://os-gg.de/) (W-LAN)
 * [Oldenbyte e.V.](https://oldenbyte.de/)
+* [Strafbier-Lan](https://strafbier-lan.de/)
 * [GybraLAN:RE](https://gybralanre.de/)
