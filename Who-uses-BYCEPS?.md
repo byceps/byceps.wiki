@@ -33,6 +33,7 @@ Here is a list of LAN party events that have been, or are, using BYCEPS:
 | [Strafbier-Lan 14](https://strafbier-lan.de/) | 12–14 December 2025 | Germany | 14 |
 | [W-LAN 2025](https://wlan.os-gg.de/) | 20–21 December 2025 | Osnabrück, Germany | 70 |
 | [LANresort 2026](https://www.lanresort.de/) | 30 April–04 May 2026 | Bispingen, Germany | 354 |
+| [Oldenbyte LAN 2026](https://oldenbyte.de/) | 14–16 August 2026 | Oldenburg, Germany | 136 |
 | [NorthCon 2026](https://www.northcon.de/) | 01–04 October 2026 | Neumünster, Germany | 1248 |
 
 **Notes**
