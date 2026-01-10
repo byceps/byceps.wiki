@@ -35,6 +35,7 @@ Here is a list of LAN party events that have been, or are, using BYCEPS:
 | [LANresort 2026](https://www.lanresort.de/) | 30 April–04 May 2026 | Bispingen, Germany | 354 |
 | [Oldenbyte LAN 2026](https://oldenbyte.de/) | 14–16 August 2026 | Oldenburg, Germany | 136 |
 | [NorthCon 2026](https://www.northcon.de/) | 01–04 October 2026 | Neumünster, Germany | 1248 |
+| [genial verpLANt #35](https://total-verplant.de/) | 27–29 March 2026 | Brake, Germany | 240 |
 
 **Notes**
 
@@ -53,3 +54,4 @@ For a slightly different perspective, here is a list of organizations/organizer 
 * [Oldenbyte e.V.](https://oldenbyte.de/)
 * [Strafbier-Lan](https://strafbier-lan.de/)
 * [GybraLAN:RE](https://gybralanre.de/)
+* [total verpLANt e.V.](https://total-verplant.de/)
